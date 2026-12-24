@@ -4,6 +4,8 @@ Lists are ordered, mutable collections. They can contain duplicate values and it
 
 Notebook reference: [3.1-Lists.ipynb](../3.1-Lists.ipynb)
 
+For practical applications, see [3.1.1-ListExamples.ipynb](3.1.1-ListExamples.ipynb), with examples for to-do lists, student grades, inventory, and user feedback.
+
 ## Creating Lists
 
 ```python
