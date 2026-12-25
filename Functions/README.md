@@ -65,3 +65,15 @@ product_and_first = multiply_and_return_first(2, 3)
 ```
 
 Use `print()` to display a value; use `return` when the caller needs to use the result.
+
+## Practical Function Examples
+
+See [4.2-examplesfunctions.ipynb](4.2-examplesfunctions.ipynb) for functions applied to common tasks:
+
+- **Temperature conversion:** use `if`/`elif` branches to convert Celsius and Fahrenheit.
+- **Password strength:** combine `len()`, `any()`, string checks such as `.isdigit()` and `.islower()`, and character membership tests.
+- **Shopping cart total:** loop through a list of item dictionaries and accumulate each item's price multiplied by its quantity.
+- **Palindrome check:** normalize text with `.lower()` and `.replace()`, then compare it with its reverse using slicing.
+- **Factorial:** use recursion with a base case to stop the recursive calls.
+- **Word frequency:** read a file with `with open()`, split and normalize words with `.lower()` and `.strip()`, and count them in a dictionary using `.get()`.
+- **Email validation:** use `re.match()` with a regular expression to check an address's format.
